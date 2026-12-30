@@ -150,6 +150,16 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
   .group{padding:20px}
 }
 
+/* LOGOS */
+.logos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.lg{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 14px;background:#fff;border-radius:12px}
+.lg img{height:auto;max-height:32px;width:auto;max-width:130px}
+.lg.tall{height:76px;padding:0 12px;margin:0 0 16px}
+.lg.tall img{max-height:60px}
+.ct .ic.logo{flex-basis:56px;height:56px;background:#fff;padding:8px}
+.ct .ic.logo img{max-width:100%;max-height:100%;width:auto;height:auto}
+.ct .ic.logo.navy{background:#000E2F;padding:5px;box-shadow:0 0 0 1px var(--line-2)}
+
 /* IMPACT: band */
 .impact{padding:96px 0;background:linear-gradient(135deg,rgba(138,92,214,.16),rgba(10,9,13,0) 60%),var(--bg)}
 .impact-row{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
@@ -389,6 +399,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
     <article class="role rv">
       <div class="role-side">
+        <div class="logos"><span class="lg"><img src="logos/intelliswift.png" alt="Intelliswift logo" width="122"></span><span class="lg"><img src="logos/samsung.svg" alt="Samsung logo" width="104"></span></div>
         <p class="role-when">Nov 2026 to Present</p>
         <h3 class="role-co">Intelliswift</h3>
         <p class="role-loc">An LTTS company · Client: Samsung<br>Chennai, India</p>
@@ -417,6 +428,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
     <article class="role rv">
       <div class="role-side">
+        <div class="logos"><span class="lg"><img src="logos/paltech.png" alt="PalTech logo" width="122"></span></div>
         <p class="role-when">May 2025 to Nov 2026</p>
         <h3 class="role-co">PalTech</h3>
         <p class="role-loc">Hyderabad, India</p>
@@ -450,6 +462,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
     <article class="role rv">
       <div class="role-side">
+        <div class="logos"><span class="lg"><img src="logos/infosys.svg" alt="Infosys logo" width="78"></span></div>
         <p class="role-when">Jan 2021 to Jun 2023</p>
         <h3 class="role-co">Infosys</h3>
         <p class="role-loc">Chennai, India</p>
@@ -639,7 +652,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
     <div class="edu-grid" style="margin-top:48px">
       <div>
         <p class="col-h">Degrees</p>
-        <div class="ed rv"><h3>MBA, Operations</h3><p class="meta">Indian Institute of Management Kashipur · 2025</p>
+        <div class="ed rv"><span class="lg tall"><img src="logos/iim-kashipur.png" alt="IIM Kashipur logo" width="59"></span><h3>MBA, Operations</h3><p class="meta">Indian Institute of Management Kashipur · 2025</p>
           <div class="badges"><span class="gold">Silver Medallist</span><span>2nd of 350</span><span>CGPA 8.72</span><span>ERP and SAP coursework</span><span>Operations research</span></div></div>
         <div class="ed rv"><h3>B.E., Mechanical Engineering</h3><p class="meta">St. Joseph's College of Engineering, Anna University · 2020</p>
           <div class="badges"><span class="gold">CGPA 8.61</span></div></div>
@@ -680,17 +693,17 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
     <p class="eyebrow rv">Certifications</p>
     <h2 class="title rv">Credentials</h2>
     <div class="cert-list" style="margin-top:48px">
-      <div class="ct rv"><div class="ic">PMI</div><div><b>Project Management Professional</b><span>PMI · 2026</span></div></div>
-      <div class="ct rv"><div class="ic">PSPO</div><div><b>Professional Scrum Product Owner II</b><span>Scrum.org · In progress</span></div></div>
-      <div class="ct rv"><div class="ic">AI</div><div><b>Claude Certified Architect, Foundations</b><span>Anthropic · 2026</span></div></div>
-      <div class="ct rv"><div class="ic">LSS</div><div><b>Lean Six Sigma Black Belt</b><span>Grant Thornton · 2024</span></div></div>
-      <div class="ct rv"><div class="ic">SAP</div><div><b>SAP Fieldglass</b><span>SAP Learning · 2026</span></div></div>
-      <div class="ct rv"><div class="ic">VMS</div><div><b>Beeline System, Level I</b><span>VMS and MSP</span></div></div>
-      <div class="ct rv"><div class="ic">G</div><div><b>Google Project Management</b><span>Google · 2024</span></div></div>
-      <div class="ct rv"><div class="ic">UI</div><div><b>Financial Analysis of Scenarios and Decisions</b><span>University of Illinois · 2024</span></div></div>
-      <div class="ct rv"><div class="ic">IBM</div><div><b>IBM Data Analyst</b><span>Professional Certificate</span></div></div>
-      <div class="ct rv"><div class="ic">G</div><div><b>Google Digital Marketing and E-commerce</b><span>Google</span></div></div>
-      <div class="ct rv"><div class="ic">PM</div><div><b>Product Management</b><span>Great Learning</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/pmi.png" alt="PMI logo"></div><div><b>Project Management Professional</b><span>PMI · 2026</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/scrum-org.png" alt="Scrum.org logo"></div><div><b>Professional Scrum Product Owner II</b><span>Scrum.org · In progress</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/claude.svg" alt="Claude by Anthropic logo"></div><div><b>Claude Certified Architect, Foundations</b><span>Anthropic · 2026</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/grant-thornton.png" alt="Grant Thornton logo"></div><div><b>Lean Six Sigma Black Belt</b><span>Grant Thornton · 2024</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/sap.svg" alt="SAP logo"></div><div><b>SAP Fieldglass</b><span>SAP Learning · 2026</span></div></div>
+      <div class="ct rv"><div class="ic logo navy"><img src="logos/beeline.png" alt="Beeline logo"></div><div><b>Beeline System, Level I</b><span>VMS and MSP</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/google.svg" alt="Google logo"></div><div><b>Google Project Management</b><span>Google · 2024</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/illinois.png" alt="University of Illinois logo"></div><div><b>Financial Analysis of Scenarios and Decisions</b><span>University of Illinois · 2024</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/ibm.svg" alt="IBM logo"></div><div><b>IBM Data Analyst</b><span>Professional Certificate</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/google.svg" alt="Google logo"></div><div><b>Google Digital Marketing and E-commerce</b><span>Google</span></div></div>
+      <div class="ct rv"><div class="ic logo"><img src="logos/great-learning.png" alt="Great Learning logo"></div><div><b>Product Management</b><span>Great Learning</span></div></div>
     </div>
   </div>
 </section>

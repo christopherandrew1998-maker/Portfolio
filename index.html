@@ -152,20 +152,23 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
 /* LOGOS */
 .logos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.lg{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 14px;background:#fff;border-radius:12px}
-.lg img{height:auto;max-height:32px;width:auto;max-width:130px}
-.lg.tall{height:76px;padding:0 12px;margin:0 0 16px}
-.lg.tall img{max-height:60px}
+.lg{display:inline-flex;align-items:center;justify-content:center;width:156px;height:56px;padding:0 14px;background:#fff;border-radius:12px}
+.lg img{height:auto;max-height:32px;width:auto;max-width:112px}
+.lg.tall{width:140px;height:76px;padding:0 12px;margin:0 0 16px}
+.lg.tall img{max-height:58px}
 .lg.row{margin:0 8px 0 0}
 .tagcard .dot.logo{width:44px;height:44px;background:#fff;padding:5px;flex:0 0 44px}
 .tagcard .dot.logo img{width:100%;height:auto}
 .path.logos-path{gap:0}
 .path.logos-path li{align-items:center;gap:18px;padding:14px 0;border-top:1px solid var(--line)}
 .path.logos-path li:first-child{border-top:0}
-.path.logos-path .when{flex:0 0 84px;letter-spacing:.04em;font-size:13px;text-transform:none}
+.about-body .path-h{display:flex;justify-content:space-between;align-items:baseline;margin:36px 0 4px;padding:0 0 10px;border-bottom:1px solid var(--line-2);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
+.about-body .path-h span{letter-spacing:0;text-transform:none;font-weight:500;color:var(--accent)}
+.path.logos-path{margin:0}
+.path .what .when{display:block;letter-spacing:.01em;font-size:13px;font-weight:500;text-transform:none;margin-top:4px}
 .path .plate{flex:0 0 104px;height:52px;background:#fff;border-radius:10px;padding:6px 10px;display:flex;align-items:center;justify-content:center}
 .path .plate img{max-width:100%;max-height:40px;width:auto;height:auto}
-@media (max-width:480px){.path.logos-path li{gap:12px}.path.logos-path .when{flex-basis:66px;font-size:12px}.path .plate{flex-basis:84px;padding:6px 8px}}
+@media (max-width:480px){.path.logos-path li{gap:12px}.path .plate{flex-basis:84px;padding:6px 8px}}
 .ct .ic.logo{flex-basis:56px;height:56px;background:#fff;padding:8px}
 .ct .ic.logo img{max-width:100%;max-height:100%;width:auto;height:auto}
 .ct .ic.logo.navy{background:#000E2F;padding:5px;box-shadow:0 0 0 1px var(--line-2)}
@@ -365,12 +368,16 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
       <div class="about-body rv">
         <p>My path runs from <b>mechanical engineering</b> through <b>cloud and software systems</b> and an <b>operations MBA</b> into product and business analysis. The domains changed; the instinct to map a system end to end and improve it never did.</p>
         <p>Today I am an Associate Product Manager at <b>Intelliswift, an LTTS company</b>, deployed at <b>Samsung</b> on its global shopping app. Before that I led product, delivery and analysis for a global enterprise SaaS platform at PalTech.</p>
+        <p class="path-h">Work experience<span>4+ years</span></p>
         <ul class="path logos-path">
-          <li><span class="when">2026 to now</span><span class="plate"><img src="logos/intelliswift.png" alt="Intelliswift logo"></span><span class="what">Intelliswift, client Samsung<small>Associate Product Manager, global Shop App</small></span></li>
-          <li><span class="when">2025 to 2026</span><span class="plate"><img src="logos/paltech.png" alt="PalTech logo"></span><span class="what">PalTech<small>Associate Manager, Business and Product Analysis</small></span></li>
-          <li><span class="when">2025</span><span class="plate"><img src="logos/iim-kashipur.png" alt="IIM Kashipur logo"></span><span class="what">IIM Kashipur<small>MBA Operations, Silver Medallist</small></span></li>
-          <li><span class="when">2021 to 2023</span><span class="plate"><img src="logos/infosys.svg" alt="Infosys logo"></span><span class="what">Infosys<small>Senior Systems Engineer, cloud migration</small></span></li>
-          <li><span class="when">2020</span><span class="plate"><img src="logos/st-josephs.png" alt="St. Joseph's College of Engineering logo"></span><span class="what">St. Joseph's College of Engineering<small>B.E. Mechanical Engineering, Anna University</small></span></li>
+          <li><span class="plate"><img src="logos/intelliswift.png" alt="Intelliswift logo"></span><span class="what">Intelliswift, client Samsung<small>Associate Product Manager</small><span class="when">Nov 2026 to present</span></span></li>
+          <li><span class="plate"><img src="logos/paltech.png" alt="PalTech logo"></span><span class="what">PalTech<small>Associate Manager, Business and Product Analysis</small><span class="when">May 2025 to Nov 2026 · 1 yr 6 mos</span></span></li>
+          <li><span class="plate"><img src="logos/infosys.svg" alt="Infosys logo"></span><span class="what">Infosys<small>Senior Systems Engineer</small><span class="when">Jan 2021 to Jun 2023 · 2 yrs 5 mos</span></span></li>
+        </ul>
+        <p class="path-h">Education<span>MBA and B.E.</span></p>
+        <ul class="path logos-path">
+          <li><span class="plate"><img src="logos/iim-kashipur.png" alt="IIM Kashipur logo"></span><span class="what">IIM Kashipur<small>MBA Operations, Silver Medallist</small><span class="when">2023 to 2025 · 2 yrs</span></span></li>
+          <li><span class="plate"><img src="logos/st-josephs.png" alt="St. Joseph's College of Engineering logo"></span><span class="what">St. Joseph's College of Engineering<small>B.E. Mechanical Engineering, Anna University</small><span class="when">2016 to 2020 · 4 yrs</span></span></li>
         </ul>
       </div>
     </div>
@@ -409,7 +416,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
     <article class="role rv">
       <div class="role-side">
-        <div class="logos"><span class="lg"><img src="logos/intelliswift.png" alt="Intelliswift logo" width="122"></span><span class="lg"><img src="logos/samsung.svg" alt="Samsung logo" width="104"></span></div>
+        <div class="logos"><span class="lg"><img src="logos/intelliswift.png" alt="Intelliswift logo" width="112"></span><span class="lg"><img src="logos/samsung.svg" alt="Samsung logo" width="112"></span></div>
         <p class="role-when">Nov 2026 to Present</p>
         <h3 class="role-co">Intelliswift</h3>
         <p class="role-loc">An LTTS company · Client: Samsung<br>Chennai, India</p>
@@ -438,8 +445,8 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
 
     <article class="role rv">
       <div class="role-side">
-        <div class="logos"><span class="lg"><img src="logos/paltech.png" alt="PalTech logo" width="122"></span></div>
-        <p class="role-when">May 2025 to Nov 2026</p>
+        <div class="logos"><span class="lg"><img src="logos/paltech.png" alt="PalTech logo" width="112"></span></div>
+        <p class="role-when">May 2025 to Nov 2026 · 1 yr 6 mos</p>
         <h3 class="role-co">PalTech</h3>
         <p class="role-loc">Hyderabad, India</p>
       </div>
@@ -473,7 +480,7 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
     <article class="role rv">
       <div class="role-side">
         <div class="logos"><span class="lg"><img src="logos/infosys.svg" alt="Infosys logo" width="78"></span></div>
-        <p class="role-when">Jan 2021 to Jun 2023</p>
+        <p class="role-when">Jan 2021 to Jun 2023 · 2 yrs 5 mos</p>
         <h3 class="role-co">Infosys</h3>
         <p class="role-loc">Chennai, India</p>
       </div>
@@ -662,9 +669,9 @@ section{padding:120px 0;scroll-margin-top:var(--nav)}
     <div class="edu-grid" style="margin-top:48px">
       <div>
         <p class="col-h">Degrees</p>
-        <div class="ed rv"><span class="lg tall"><img src="logos/iim-kashipur.png" alt="IIM Kashipur logo" width="59"></span><h3>MBA, Operations</h3><p class="meta">Indian Institute of Management Kashipur · 2025</p>
+        <div class="ed rv"><span class="lg tall"><img src="logos/iim-kashipur.png" alt="IIM Kashipur logo" width="59"></span><h3>MBA, Operations</h3><p class="meta">Indian Institute of Management Kashipur · 2023 to 2025</p>
           <div class="badges"><span class="gold">Silver Medallist</span><span>2nd of 350</span><span>CGPA 8.72</span><span>ERP and SAP coursework</span><span>Operations research</span></div></div>
-        <div class="ed rv"><span class="lg tall row"><img src="logos/st-josephs.png" alt="St. Joseph's College of Engineering logo" width="60"></span><span class="lg tall"><img src="logos/anna-university.png" alt="Anna University logo" width="60"></span><h3>B.E., Mechanical Engineering</h3><p class="meta">St. Joseph's College of Engineering, Anna University · 2020</p>
+        <div class="ed rv"><span class="lg tall row"><img src="logos/st-josephs.png" alt="St. Joseph's College of Engineering logo" width="60"></span><span class="lg tall"><img src="logos/anna-university.png" alt="Anna University logo" width="60"></span><h3>B.E., Mechanical Engineering</h3><p class="meta">St. Joseph's College of Engineering, Anna University · 2016 to 2020</p>
           <div class="badges"><span class="gold">CGPA 8.61</span></div></div>
       </div>
       <div>
